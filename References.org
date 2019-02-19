@@ -1,1 +1,7 @@
-[[https://www.nxp.com/docs/en/data-sheet/PCF8591.pdf][PCF8591 Data-Sheet]]
+*** PCF8591 / YL-40 Module
+#+attr_html: width="10px"
+[[http://vctec.co.kr/web/product/big/201601/7466_shop1_289922.jpg]]
+- [[https://www.nxp.com/docs/en/data-sheet/PCF8591.pdf][PCF8591 (8-bit A/D and D/A converter) Data-Sheet]]
+- [[http://blog.chrysocome.net/2013/04/graphing-inputs-of-pcf8591.html][YL-40 C code with tutorial]]
+- [[https://brainfyre.wordpress.com/2012/10/25/pcf8591-yl-40-ad-da-module-review/][YL-40 Information, Schematic, and sample Arduino code]]
+
