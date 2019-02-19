@@ -1,2 +1,1 @@
-* References
 [[https://www.nxp.com/docs/en/data-sheet/PCF8591.pdf][PCF8591 Data-Sheet]]
